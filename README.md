@@ -1,11 +1,16 @@
+# FORMA
 
-  # FORMA
+Responsive agency landing-page concept built from a Figma design.
 
-  This is a code bundle for FORMA. The original project is available at https://www.figma.com/design/PSAL7VpQQpH5Ja1S2lsrgE/FORMA.
+**Live demo:** https://forma-developer.netlify.app/
 
-  ## Running the code
+Original design: https://www.figma.com/design/PSAL7VpQQpH5Ja1S2lsrgE/FORMA
 
-  Run `npm i` to install the dependencies.
+## Run locally
 
-  Run `npm run dev` to start the development server.
-  
+```sh
+npm install
+npm run dev
+```
+
+This is a portfolio concept rather than a claim of client engagements.
